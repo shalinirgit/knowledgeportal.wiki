@@ -1,14 +1,18 @@
 Welcome to the sTech wiki!
 
-**Project Management Tool**
 
+******************************Languages: ******************************
 
-**Technology**
-Java, C, C#, Objective C, VB, VB.net, Python, R
+Java, C, C#, Objective C, VB,Python, R
 
-J2EE frameworks - JSP, Servlets, Struts, Spring, Seam, JSF, Hibernate, JPA, Tapestry, Ruby on Rails
+****************************Frameworks : ****************************
+* * J2EE frameworks -
+* * * * JSP, Servlets, Struts, Spring, Seam, JSF, Hibernate,JMS, JPA, Tapestry, Ruby on Rails
+* .NET framework
+ASP.net, VB.net, C#
 
-
+****************************EAI Tools: ****************************
+Mercator Integration
 
 
 

@@ -1,7 +1,12 @@
 Welcome to the sTech wiki!
 
-# Project Management Tools
+# Project Management
+ ## Tools
 Excel, Powerpoint, Office, G-Suite, Sharepoint, MPP, RTC, Jira, Confluence, Quip, BOX, Keynote, Numbers
+##  Certification
+   Safe Agilist 4, CSM, ITIL, PMP
+Topics
+    Waterfall, Agile Method( Scrum, Kanban and Lean)
 
 # Languages
 

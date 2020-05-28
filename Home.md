@@ -66,7 +66,14 @@ Application Integration
 Application Mordernization
 Content Management Systems
 
+# Domains
 
+E-commerce 
+Retails
+Supply chain Management
+Health Care
+Insurance
+Finance
 
 
 

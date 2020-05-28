@@ -57,6 +57,14 @@ Manual Testing, Junits, Seleneium Testing, Http Unit, Cactus and Cucumber
 # Build Methodology
 Ant, Cruisecontrol, Jenekins
 
+# Projects
+
+Application Development
+Web Application Development
+Application Integration
+Application Mordernization
+Content Management Systems
+
 
 
 

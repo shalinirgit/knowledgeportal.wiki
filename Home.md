@@ -1,7 +1,11 @@
 Welcome to the sTech wiki!
+
+# Project Management Tools
+Excel, Powerpoint, Office, G-Suite, Sharepoint, MPP, RTC, Jira, Confluence, Quip, BOX, Keynote, Numbers
+
 # Languages
 
-Java, C, C#, Objective C, VB,Python, R
+Java, C, C#, Objective C, VB,Python, R, HTML, Javascript, XML(Dom, SAX, Castor, XmlBeans)
 
 # Frameworks
 *  J2EE frameworks -
@@ -19,10 +23,29 @@ Performace Tunning Tools : Jprofiler, Jprobe
 Content Management System : Drupal, Alfresco
 Oracle Middleware Fusion : Oracle SOA
 
-# Open Scource Technologies
+# Open Source Technologies
 DSpace, Seam, LAMP stack, JBoss Server
 
 # Content Management System
 Oracle Webcenter Sites, IBM Websphere commerce server, Adobe Experiance Manager
+
+# Operation System
+Windows, Mac, Solaris
+
+# Design Patterns
+Architectural Design Patterns
+J2EE Design Patterns
+Java Design Patterns
+
+# Databases
+Oracle, Mysql
+Mongo, Postgress
+
+# Emerging Technologies
+Ajax, Angular, ReactJS, NodeJS
+Cybersecurity, Big data, AI and Machine Learning
+Data Science, Business Intelligent Tools
+
+
 
 

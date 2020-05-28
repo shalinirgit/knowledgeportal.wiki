@@ -1,6 +1,6 @@
 Welcome to the sTech wiki!
 
-# Project Management
+[Project Management](https://github.com/shalinirgit/svrepo/wiki/Management)
  ## Tools
 Excel, Powerpoint, Office, G-Suite, Sharepoint, MPP, RTC, Jira, Confluence, Quip, BOX, Keynote, Numbers
 ##  Certification

@@ -50,6 +50,7 @@ Mongo, Postgress
 Ajax, Angular, ReactJS, NodeJS
 Cybersecurity, Big data, AI and Machine Learning
 Data Science, Business Intelligent Tools(Tableau), IOT
+Cloud : AWS, Google, IBM, Adobe Cloud, Microsoft Cloud
 
 # Testing Methodology
 Manual Testing, Junits, Seleneium Testing, Http Unit, Cactus and Cucumber

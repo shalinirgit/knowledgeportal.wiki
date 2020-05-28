@@ -49,7 +49,15 @@ Mongo, Postgress
 # Emerging Technologies
 Ajax, Angular, ReactJS, NodeJS
 Cybersecurity, Big data, AI and Machine Learning
-Data Science, Business Intelligent Tools
+Data Science, Business Intelligent Tools(Tableau), IOT
+
+# Testing Methodology
+Manual Testing, Junits, Seleneium Testing, Http Unit, Cactus and Cucumber
+
+# Build Methodology
+Ant, Cruisecontrol, Jenekins
+
+
 
 
 

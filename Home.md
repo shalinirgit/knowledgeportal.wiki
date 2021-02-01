@@ -26,14 +26,13 @@ Mercator Integration, MQ Series, Web Serivices - Jboss and Axis
 Reference Architecture : Jboss, Oracle 
 Data Center Consolidations :Metastorm Provision
 Performace Tunning Tools : Jprofiler, Jprobe
-Content Management System : Drupal, Alfresco
 Oracle Middleware Fusion : Oracle SOA
 
 # Open Source Technologies
 DSpace, Seam, LAMP stack, JBoss Server
 
 # Content Management System
-Oracle Webcenter Sites, IBM Websphere commerce server, Adobe Experiance Manager
+Oracle Webcenter Sites, IBM Websphere commerce server, Adobe Experiance Manager, Drupal, Alfresco, WordPress
 
 # Operation System
 Windows, Mac, Solaris
